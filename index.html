@@ -3,12 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>히로시마 2박 3일 렌터카 &amp; 노천탕 힐링 여행 일정표</title>
-  <meta name="description" content="인천 직항 1월 15일(금)~17일(일) 히로시마 2박 3일 렌터카 드라이브 &amp; 노천탕 힐링 여행 일정표" />
+  <title>히로시마 &amp; 마쓰야마 2박 3일 노천탕·드라이브·맛집 가이드</title>
+  <meta name="description" content="인천 직항 1월 15일(금)~17일(일) 히로시마·마쓰야마 2박 3일 시마나미 카이도 드라이브, 도고온천·미야지마 노천탕 숙소, 크루즈 페리, 저녁 맛집 및 공식 홈페이지 총정리" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="히로시마 2박 3일 렌터카 &amp; 노천탕 힐링 여행 일정표" />
-  <meta property="og:description" content="1월 15일(금)~17일(일) · 미야지마 노천탕 숙소, 오노미치 드라이브, 2박 3일 추천 일정" />
+  <meta property="og:title" content="히로시마 &amp; 마쓰야마 2박 3일 노천탕·드라이브·맛집 가이드" />
+  <meta property="og:description" content="1월 15일(금)~17일(일) · 시마나미 카이도, 도고온천·미야지마 노천탕, 저녁 맛집, 공식 홈페이지·지도 &amp; 한국인 블로그 후기 TOP 10" />
   <meta property="og:url" content="https://maxcode777.github.io/hiroshima-healing-trip/" />
+  <meta property="og:image" content="https://maxcode777.github.io/hiroshima-healing-trip/og-preview.png?v=2" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
   <style>
     :root {
       --bg: #f6f7f5;
@@ -16,30 +20,33 @@
       --text: #1f2937;
       --muted: #5b6472;
       --accent: #2c5e4f;
+      --accent-dark: #21473c;
       --accent-soft: #e8f1ee;
       --warm: #b4653c;
       --warm-soft: #fbf1eb;
       --border: #e5e7eb;
     }
     * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
       margin: 0;
       font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.65;
+      -webkit-text-size-adjust: 100%;
     }
     .container {
-      max-width: 960px;
+      max-width: 980px;
       margin: 0 auto;
-      padding: 40px 20px 64px;
+      padding: 28px 16px 64px;
     }
     header.hero {
       background: linear-gradient(135deg, #21473c 0%, #376d5c 100%);
       color: #ffffff;
       border-radius: 20px;
-      padding: 36px 32px;
-      margin-bottom: 28px;
+      padding: 32px 26px;
+      margin-bottom: 16px;
       box-shadow: 0 12px 30px rgba(33, 71, 60, 0.16);
     }
     .badge-row {
@@ -52,50 +59,158 @@
       background: rgba(255, 255, 255, 0.16);
       padding: 5px 12px;
       border-radius: 999px;
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       font-weight: 500;
     }
     header.hero h1 {
       margin: 0 0 10px;
-      font-size: 1.85rem;
+      font-size: 1.72rem;
+      line-height: 1.3;
       letter-spacing: -0.02em;
     }
     header.hero p {
-      margin: 0;
-      opacity: 0.92;
-      font-size: 1rem;
+      margin: 0 0 18px;
+      opacity: 0.93;
+      font-size: 0.98rem;
     }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .btn-copy {
+      appearance: none;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+    .btn-copy:hover { background: rgba(255, 255, 255, 0.24); }
+    .hero-note {
+      font-size: 0.82rem;
+      opacity: 0.86;
+    }
+
+    /* Sticky quick navigation */
+    .quick-nav {
+      position: sticky;
+      top: 8px;
+      z-index: 20;
+      background: rgba(246, 247, 245, 0.92);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 8px 10px;
+      margin-bottom: 28px;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .quick-nav::-webkit-scrollbar { display: none; }
+    .quick-nav a {
+      flex: 0 0 auto;
+      text-decoration: none;
+      color: var(--accent-dark);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+    .quick-nav a:hover {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
     section {
-      margin-bottom: 32px;
+      margin-bottom: 36px;
+      scroll-margin-top: 72px;
     }
     h2 {
-      font-size: 1.3rem;
-      margin: 0 0 16px;
+      font-size: 1.28rem;
+      margin: 0 0 14px;
       color: var(--accent);
       display: flex;
       align-items: center;
       gap: 8px;
     }
+    h3.sub-heading {
+      font-size: 1.02rem;
+      color: #374151;
+      margin: 22px 0 12px;
+      padding-left: 10px;
+      border-left: 4px solid var(--accent);
+    }
+    h3.sub-heading.warm {
+      border-left-color: var(--warm);
+    }
+
+    /* Route Map Box */
+    .route-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 18px 14px;
+      margin-bottom: 16px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+    }
+    .route-card-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--accent-dark);
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .route-card-title span.sub {
+      font-weight: 500;
+      color: var(--muted);
+      font-size: 0.84rem;
+    }
+    .route-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
     .grid-2 {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 18px;
+      gap: 16px;
     }
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 22px 24px;
+      padding: 20px 22px;
       box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
     }
     .card h3 {
       margin: 0 0 8px;
-      font-size: 1.12rem;
+      font-size: 1.1rem;
       color: #111827;
     }
     .tag {
       display: inline-block;
-      font-size: 0.78rem;
+      font-size: 0.77rem;
       font-weight: 600;
       padding: 3px 9px;
       border-radius: 6px;
@@ -108,13 +223,98 @@
       color: var(--warm);
     }
     ul.clean {
-      margin: 8px 0 0;
+      margin: 6px 0 0;
       padding-left: 18px;
       color: #374151;
+      font-size: 0.94rem;
     }
-    ul.clean li {
+    ul.clean li { margin-bottom: 6px; }
+
+    /* Link Preview Footer inside cards */
+    .link-preview {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .domain-pill {
+      font-size: 0.76rem;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      word-break: break-all;
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .btn-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 8px;
+      transition: opacity 0.15s ease, transform 0.1s ease;
+    }
+    .btn-link:hover { opacity: 0.88; }
+    .btn-link.primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .btn-link.warm-btn {
+      background: var(--warm);
+      color: #ffffff;
+    }
+    .btn-link.secondary {
+      background: var(--bg);
+      color: #374151;
+      border: 1px solid var(--border);
+    }
+
+    .info-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 20px;
+      font-size: 0.93rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .info-box.warm {
+      background: var(--warm-soft);
+      border-color: #f0d7c8;
+    }
+    .info-box strong.title {
+      display: block;
+      font-size: 0.98rem;
       margin-bottom: 6px;
+      color: var(--accent-dark);
     }
+    .info-box.warm strong.title { color: var(--warm); }
+    .info-box p { margin: 0; color: #374151; }
+
+    .tip-bar {
+      margin-top: 12px;
+      padding: 12px 16px;
+      background: var(--accent-soft);
+      border-radius: 12px;
+      font-size: 0.9rem;
+      color: var(--accent-dark);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
     .spot-list {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -125,8 +325,11 @@
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
     }
-    .spot-item strong {
+    .spot-item strong.spot-name {
       display: block;
       font-size: 1.03rem;
       margin-bottom: 6px;
@@ -134,9 +337,16 @@
     }
     .spot-item p {
       margin: 0;
-      font-size: 0.94rem;
+      font-size: 0.92rem;
       color: var(--muted);
     }
+
+    .meta-note {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin: 8px 0 0;
+    }
+
     .timeline {
       display: flex;
       flex-direction: column;
@@ -149,8 +359,9 @@
       border-right: 1px solid var(--border);
       border-bottom: 1px solid var(--border);
       border-radius: 14px;
-      padding: 20px 24px;
+      padding: 20px 22px;
     }
+    .day-card.warm-border { border-left-color: var(--warm); }
     .day-header {
       display: flex;
       flex-wrap: wrap;
@@ -160,34 +371,146 @@
       margin-bottom: 8px;
     }
     .day-title {
-      font-size: 1.1rem;
+      font-size: 1.08rem;
       font-weight: 700;
       color: #111827;
     }
     .day-date {
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       font-weight: 600;
       color: var(--accent);
       background: var(--accent-soft);
       padding: 3px 10px;
       border-radius: 999px;
     }
-    .rental-box {
-      background: var(--warm-soft);
-      border: 1px solid #f0d7c8;
-      border-radius: 14px;
-      padding: 18px 22px;
-      margin-bottom: 18px;
+    .day-card p {
+      margin: 0;
       font-size: 0.95rem;
+      color: #374151;
     }
-    .rental-box strong {
+
+    /* Korean Travel Blog Reviews TOP 10 */
+    .review-intro {
+      margin: -6px 0 16px;
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+    .review-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .review-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.03);
+    }
+    .rank-badge {
+      flex: 0 0 auto;
+      min-width: 58px;
+      text-align: center;
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 6px 8px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      letter-spacing: -0.01em;
+    }
+    .review-item.top3 .rank-badge {
+      background: var(--warm);
+      color: #ffffff;
+    }
+    .review-body {
+      flex: 1 1 auto;
+      min-width: 0;
+    }
+    .review-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .review-cat {
+      font-size: 0.75rem;
+      font-weight: 700;
       color: var(--warm);
+      background: var(--warm-soft);
+      padding: 2px 8px;
+      border-radius: 6px;
     }
+    .review-title {
+      margin: 0 0 5px;
+      font-size: 1.01rem;
+      font-weight: 700;
+      color: #111827;
+      line-height: 1.4;
+    }
+    .review-desc {
+      margin: 0 0 10px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .review-foot {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    @media (max-width: 520px) {
+      .review-item {
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+
     footer {
       text-align: center;
       color: var(--muted);
       font-size: 0.85rem;
-      margin-top: 36px;
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+    footer .btn-copy {
+      background: var(--accent);
+      border-color: var(--accent);
+      margin-top: 10px;
+    }
+    footer .btn-copy:hover { background: var(--accent-dark); }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #111827;
+      color: #ffffff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 50;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+    @media (max-width: 520px) {
+      header.hero { padding: 24px 20px; }
+      header.hero h1 { font-size: 1.45rem; }
+      .card, .day-card { padding: 18px; }
     }
   </style>
 </head>
@@ -197,92 +520,630 @@
       <div class="badge-row">
         <span class="badge">인천 직항 출발</span>
         <span class="badge">1월 15일(금) ~ 1월 17일(일) · 2박 3일</span>
-        <span class="badge">렌터카 드라이브</span>
-        <span class="badge">노천탕 힐링</span>
+        <span class="badge">시마나미 카이도 드라이브</span>
+        <span class="badge">도고온천 · 미야지마 노천탕</span>
       </div>
-      <h1>히로시마 2박 3일 노천탕 &amp; 드라이브 힐링 가이드</h1>
-      <p>세토 내해의 잔잔한 바다 풍경과 겨울 노천탕 휴식을 중심으로 구성한 여유로운 렌터카 여행 일정입니다.</p>
+      <h1>히로시마 &amp; 마쓰야마 2박 3일<br />노천탕 · 드라이브 · 저녁 맛집 가이드</h1>
+      <p>시마나미 카이도를 건너 마쓰야마 도고온천에서 1박 후, 차량 선적 크루즈 페리로 히로시마·미야지마로 돌아오는 세토 내해 순환 힐링 여행 일정입니다.</p>
+      <div class="hero-actions">
+        <button type="button" class="btn-copy" onclick="copyShareUrl()">공유 링크 복사</button>
+        <span class="hero-note">각 카드마다 공식 홈페이지·사진/지도 미리보기 링크 포함</span>
+      </div>
     </header>
 
-    <section>
-      <h2>추천 노천탕 숙소</h2>
+    <nav class="quick-nav" aria-label="섹션 바로가기">
+      <a href="#route">코스 미리보기</a>
+      <a href="#stays">노천탕 숙소</a>
+      <a href="#dinner">저녁 맛집</a>
+      <a href="#spots">드라이브·관광</a>
+      <a href="#schedule">2박 3일 일정</a>
+      <a href="#reviews">블로그 후기 TOP 10</a>
+    </nav>
+
+    <!-- 1. 코스 미리보기 & 교통 -->
+    <section id="route">
+      <h2>1. 세토 내해 순환 코스 미리보기 &amp; 교통</h2>
+
+      <div class="route-card">
+        <div class="route-card-title">
+          <span>전체 이동 동선 한눈에 보기</span>
+          <span class="sub">육로 다리(시마나미 카이도) 진출 → 크루즈 페리(차량 선적) 복귀</span>
+        </div>
+        <svg class="route-svg" viewBox="0 0 880 220" role="img" aria-label="히로시마 공항에서 오노미치, 시마나미 카이도를 거쳐 마쓰야마 도고온천으로 이동 후 크루즈 페리로 히로시마항과 미야지마로 돌아오는 순환 코스">
+          <defs>
+            <linearGradient id="seaBg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#e8f1ee" />
+              <stop offset="100%" stop-color="#f3f8f6" />
+            </linearGradient>
+            <marker id="arrowGreen" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+              <path d="M0,0 L0,6 L7,3 z" fill="#2c5e4f" />
+            </marker>
+            <marker id="arrowWarm" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+              <path d="M0,0 L0,6 L7,3 z" fill="#b4653c" />
+            </marker>
+          </defs>
+          <rect x="0" y="0" width="880" height="220" rx="14" fill="url(#seaBg)" />
+
+          <!-- Outbound Drive Path (Top) -->
+          <path d="M 110 70 C 230 50, 350 50, 440 70 C 560 90, 660 85, 760 110" fill="none" stroke="#2c5e4f" stroke-width="3.5" stroke-linecap="round" marker-end="url(#arrowGreen)" />
+          <!-- Return Cruise Ferry Path (Bottom) -->
+          <path d="M 760 124 C 620 175, 420 175, 290 148 C 200 130, 145 105, 110 82" fill="none" stroke="#b4653c" stroke-width="3.5" stroke-dasharray="7 5" stroke-linecap="round" marker-end="url(#arrowWarm)" />
+
+          <!-- Labels on paths -->
+          <rect x="462" y="42" width="166" height="24" rx="12" fill="#2c5e4f" />
+          <text x="545" y="58" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">시마나미 카이도 (드라이브)</text>
+
+          <rect x="425" y="160" width="222" height="26" rx="13" fill="#b4653c" />
+          <text x="536" y="177" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">크루즈 페리 차량 선적 (약 2시간 40분)</text>
+
+          <!-- Nodes -->
+          <!-- Node 1: Hiroshima Airport -->
+          <circle cx="105" cy="72" r="10" fill="#ffffff" stroke="#2c5e4f" stroke-width="3.5" />
+          <text x="105" y="44" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">히로시마 공항</text>
+          <text x="105" y="102" text-anchor="middle" font-size="10.5" fill="#5b6472">렌터카 픽업·반납</text>
+
+          <!-- Node 2: Onomichi / Mirai -->
+          <circle cx="345" cy="60" r="10" fill="#ffffff" stroke="#2c5e4f" stroke-width="3.5" />
+          <text x="345" y="34" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">오노미치 · 미라이신노오카</text>
+          <text x="345" y="88" text-anchor="middle" font-size="10.5" fill="#5b6472">해안길·대리석 정원</text>
+
+          <!-- Node 3: Matsuyama -->
+          <circle cx="765" cy="116" r="12" fill="#b4653c" stroke="#ffffff" stroke-width="3" />
+          <text x="765" y="92" text-anchor="middle" font-size="13" font-weight="800" fill="#b4653c">마쓰야마 · 도고온천</text>
+          <text x="765" y="148" text-anchor="middle" font-size="11" font-weight="600" fill="#374151">1박 숙소 &amp; 도미밥·맥주</text>
+
+          <!-- Node 4: Hiroshima Port / Miyajima -->
+          <circle cx="285" cy="146" r="10" fill="#ffffff" stroke="#b4653c" stroke-width="3.5" />
+          <text x="285" y="180" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1f2937">히로시마항 · 미야지마</text>
+          <text x="285" y="198" text-anchor="middle" font-size="10.5" fill="#5b6472">2박 노천탕 &amp; 오코노미야키·굴</text>
+        </svg>
+      </div>
+
+      <div class="grid-2">
+        <div class="info-box">
+          <div>
+            <strong class="title">히로시마 공항 렌터카 &amp; 시마나미 카이도</strong>
+            <p>공항 주변에 도요타·타임즈카·오릭스·니뽄·마쯔다 렌터카 공항점이 모여 있습니다. 오노미치와 에히메현 이마바리를 잇는 해상 도로 ‘시마나미 카이도’를 달리며 세토 내해 섬 풍경을 즐기고 마쓰야마로 진입합니다.</p>
+          </div>
+          <div class="link-preview">
+            <span class="domain-pill">ononavi.jp · 오노미치·시마나미 관광정보</span>
+            <div class="btn-row">
+              <a class="btn-link primary" href="https://www.ononavi.jp/" target="_blank" rel="noopener noreferrer">공식 홈페이지 ↗</a>
+              <a class="btn-link secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Shimanami+Kaido" target="_blank" rel="noopener noreferrer">지도·사진 보기 ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-box warm">
+          <div>
+            <strong class="title">마쓰야마 관광항 ⇄ 히로시마항 크루즈 페리 (차량 선적)</strong>
+            <p>세토내해 기선·이시자키 기선 공동 운항 일반 <strong>크루즈 페리</strong>로 차량을 실은 채 약 <strong>2시간 40분</strong> 이동합니다. (※ 고속선 ‘슈퍼 제트’는 차량 선적 불가) 출항 30~60분 전 도착 및 차검증 지참을 권장합니다.</p>
+          </div>
+          <div class="link-preview">
+            <span class="domain-pill">setonaikaikisen.co.jp · 운항 시간표·선적 안내</span>
+            <div class="btn-row">
+              <a class="btn-link warm-btn" href="https://setonaikaikisen.co.jp/" target="_blank" rel="noopener noreferrer">공식 홈페이지 ↗</a>
+              <a class="btn-link secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Matsuyama+Kanko+Port" target="_blank" rel="noopener noreferrer">마쓰야마 관광항 지도 ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 추천 노천탕 숙소 -->
+    <section id="stays">
+      <h2>2. 추천 노천탕 숙소 (마쓰야마 + 히로시마)</h2>
+
+      <h3 class="sub-heading warm">마쓰야마 · 도고온천 숙소 (1일차 추천)</h3>
       <div class="grid-2">
         <article class="card">
-          <span class="tag">미야지마구치 · 온천 료칸형</span>
-          <h3>Miyajima-an Hiroshima</h3>
-          <ul class="clean">
-            <li>실내탕과 함께 노천탕을 갖추어 1월의 차가운 바깥 공기를 맞으며 온천욕을 즐기기 좋습니다.</li>
-            <li>미야지마행 페리 선착장 인근에 자리해 섬 산책과 숙소 휴식을 자연스럽게 연결할 수 있습니다.</li>
-            <li>다이닝과 바 공간이 마련되어 있어 저녁 시간 숙소 내에서 조용히 머물기 좋습니다.</li>
-          </ul>
+          <div>
+            <span class="tag warm">도고온천 본관 옆 · 노포 료칸</span>
+            <h3>도고 온센 야마토야 혼텐 (Yamatoya Honten)</h3>
+            <ul class="clean">
+              <li>1868년 창업한 명문 료칸으로 도고온천 본관 및 상점가 바로 옆에 있어 저녁 도보 이동이 최상입니다.</li>
+              <li>본관과 같은 수질의 온천을 사용하는 대욕장과 편백(히노키) 노천탕을 갖추고 있습니다.</li>
+              <li>구내 전용 주차장으로 렌터카 이용이 편하며, 온천 후 라운지 무료 음료·간식 서비스가 매력적입니다.</li>
+            </ul>
+          </div>
+          <div class="link-preview">
+            <span class="domain-pill">yamatoyahonten.com</span>
+            <div class="btn-row">
+              <a class="btn-link warm-btn" href="https://www.yamatoyahonten.com/" target="_blank" rel="noopener noreferrer">공식 홈페이지 ↗</a>
+              <a class="btn-link secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Yamatoya+Honten+Dogo+Onsen" target="_blank" rel="noopener noreferrer">사진·지도 미리보기 ↗</a>
+            </div>
+          </div>
         </article>
+
         <article class="card">
-          <span class="tag warm">세토 내해 오션뷰 · 리조트형</span>
-          <h3>그랜드 프린스호텔 히로시마</h3>
-          <ul class="clean">
-            <li>세토 내해 연안에 위치해 바다 전망을 바라보며 온천욕을 즐길 수 있습니다.</li>
-            <li>도심과 해안의 중간 지점으로 렌터카 주차 및 이동 동선이 쾌적합니다.</li>
-            <li>온천 대욕장과 스파·레스토랑 시설이 함께 있어 이동 피로를 줄이며 휴식하기 좋습니다.</li>
-          </ul>
+          <div>
+            <span class="tag warm">400년 전통 · 일본 정원 료칸</span>
+            <h3>도고 온센 후나야 (Dogo Yado Funaya)</h3>
+            <ul class="clean">
+              <li>1627년 창업해 나쓰메 소세키 등 문인들이 사랑한 고즈넉한 일본 정원 료칸입니다.</li>
+              <li>자연 정원과 이어지는 정갈한 대욕장·노천탕에서 1월 겨울 온천의 정취를 깊게 누릴 수 있습니다.</li>
+              <li>도고온천 본관 도보 2~3분 거리이며, 투숙객 전용 주차장(직원 안내)이 잘 갖춰져 있습니다.</li>
+            </ul>
+          </div>
+          <div class="link-preview">
+            <span class="domain-pill">dogo-funaya.co.jp</span>
+            <div class="btn-row">
+              <a class="btn-link warm-btn" href="https://www.dogo-funaya.co.jp/" target="_blank" rel="noopener noreferrer">공식 홈페이지 ↗</a>
+              <a class="btn-link secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Dogo+Onsen+Funaya+Matsuyama" target="_blank" rel="noopener noreferrer">사진·지도 미리보기 ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="tip-bar">
+        <span><strong>숙소 선택 팁:</strong> 프라이빗 전세탕(가족탕)과 넓은 발렛 파킹을 원하시면 모던 료칸 <strong>도고칸 (Dogokan)</strong>도 추천합니다.</span>
+        <div class="btn-row">
+          <a class="btn-link primary" href="https://www.dogokan.co.jp/" target="_blank" rel="noopener noreferrer">도고칸 공식 홈페이지 ↗</a>
+          <a class="btn-link secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Dogokan+Matsuyama" target="_blank" rel="noopener noreferrer">지도 ↗</a>
+        </div>
+      </div>
+
+      <h3 class="sub-heading">히로시마 · 미야지마 숙소 (2일차 추천)</h3>
+      <div class="grid-2">
+        <article class="card">
+          <div>
+            <span class="tag">미야지마구치 · 온천 료칸형</span>
+            <h3>Miyajima-an Hiroshima (아키의 미야지마안)</h3>
+            <ul class="clean">
+              <li>실내탕과 함께 노천탕을 갖추어 1월의 차가운 바깥 공기를 맞으며 온천욕을 즐기기 좋습니다.</li>
+              <li>미야지마행 페리 선착장 인근에 자리해 3일차 아침 섬 산책 동선이 매우 매끄럽습니다.</li>
+              <li>다이닝과 바 공간이 마련되어 있어 저녁 시간 숙소 내에서 조용히 머물기 좋습니다.</li>
+            </ul>
+          </div>
+          <div class="link-preview">
+            <span class="domain-pill">miyajima-an.com</span>
+            <div class="btn-row">
+              <a class="btn-link primary" href="https://www.miyajima-an.com/" target="_blank" rel="noopener noreferrer">공식 홈페이지 ↗</a>
+              <a class="btn-link secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Miyajima-an+Hiroshima" target="_blank" rel="noopener noreferrer">사진·지도 미리보기 ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="tag">세토 내해 오션뷰 · 리조트형</span>
+            <h3>그랜드 프린스호텔 히로시마</h3>
+            <ul class="clean">
+              <li>세토 내해 연안에 위치해 바다 전망 노천 온천과 대욕장을 동시에 즐길 수 있습니다.</li>
+              <li>마쓰야마발 크루즈 페리가 도착하는 히로시마항(우지나항) 인근이라 2일차 하선 후 이동·주차가 쾌적합니다.</li>
+              <li>스파와 레스토랑 시설이 잘 갖추어져 있어 이동 피로를 풀며 쉬기 좋습니다.</li>
+            </ul>
+          </div>
+          <div class="link-preview">
+            <span class="domain-pill">princehotels.co.jp/hiroshima</span>
+            <div class="btn-row">
+              <a class="btn-link primary" href="https://www.princehotels.co.jp/hiroshima/" target="_blank" rel="noopener noreferrer">공식 홈페이지 ↗</a>
+              <a class="btn-link secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Grand+Prince+Hotel+Hiroshima" target="_blank" rel="noopener noreferrer">사진·지도 미리보기 ↗</a>
+            </div>
+          </div>
         </article>
       </div>
     </section>
 
-    <section>
-      <h2>렌터카 픽업 &amp; 주요 힐링·드라이브 스폿</h2>
-      <div class="rental-box">
-        <strong>히로시마 공항 렌터카 픽업:</strong> 공항 주변에 도요타 렌트카, 타임즈카, 오릭스 렌트카, 니뽄 렌트카, 마쯔다 렌트카 히로시마 공항점이 모여 있어 도착 직후 수령과 마지막 날 반납이 편리합니다.
+    <!-- 3. 저녁 추천 맛집 -->
+    <section id="dinner">
+      <h2>3. 저녁 추천 맛집 (마쓰야마 3곳 + 히로시마 3곳)</h2>
+
+      <h3 class="sub-heading warm">마쓰야마 저녁 맛집 — 도미밥 &amp; 도고 수제맥주 (1일차)</h3>
+      <div class="spot-list">
+        <article class="card">
+          <div>
+            <span class="tag warm">우와지마식 생도미밥 원조</span>
+            <h3>가도야 (KADOYA / かどや)</h3>
+            <ul class="clean">
+              <li>신선한 생도미회를 날달걀 노른자가 든 특제 간장소스에 적셔 밥에 비벼 먹는 우와지마식 타이메시 대표 맛집입니다.</li>
+              <li>도고 츠바키자카점(도고온천 본관·아스카노유 옆)과 오카이도점이 있어 숙소·시내 동선 모두 편리합니다.</li>
+              <li>자코텐(에히메 어묵 튀김), 지역 사케 곁들이기도 좋으며 저녁 오픈(17:00~17:30) 직후 방문을 추천합니다.</li>
+            </ul>
+          </div>
+          <div class="link-preview">
+            <span class="domain-pill">kadoya-taimeshi.com</span>
+            <div class="btn-row">
+              <a class="btn-link warm-btn" href="https://www.kadoya-taimeshi.com/" target="_blank" rel="noopener noreferrer">공식 홈페이지 ↗</a>
+              <a class="btn-link secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Kadoya+Dogo+Tsubakizaka+Matsuyama" target="_blank" rel="noopener noreferrer">사진·지도 미리보기 ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="tag warm">마쓰야마식 도미솥밥 &amp; 우와지마식</span>
+            <h3>아키요시 (Akiyoshi / 秋嘉)</h3>
+            <ul class="clean">
+              <li>도미를 통째로 쌀과 함께 솥에 지어내는 따뜻한 마쓰야마식 도미솥밥과 우와지마식을 모두 맛볼 수 있습니다.</li>
+              <li>밥을 절반쯤 먹은 뒤 따뜻한 육수를 부어 오차즈케로 마무리하는 정갈한 한상차림이 일품입니다.</li>
+              <li>오카이도 본점(마쓰야마성 입구)과 도고점(도고온천 상점가)이 있으며 저녁 웨이팅이 잦아 이른 방문이 유리합니다.</li>
+            </ul>
+          </div>
+          <div class="link-preview">
+            <span class="domain-pill">w-harmony.jp</span>
+            <div class="btn-row">
+              <a class="btn-link warm-btn" href="https://w-harmony.jp/" target="_blank" rel="noopener noreferrer">공식 홈페이지 ↗</a>
+              <a class="btn-link secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Matsuyama+Taimeshi+Akiyoshi+Dogo" target="_blank" rel="noopener noreferrer">사진·지도 미리보기 ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="tag warm">온천 후 수제맥주 · 11:00~22:00</span>
+            <h3>도고 맥주관 (道後麦酒館)</h3>
+            <ul class="clean">
+              <li>도고온천 본관 바로 맞은편에 자리한 미즈구치 주조 직영 브루어리 펍으로 저녁 2차·야식 코스로 제격입니다.</li>
+              <li>도고 수제맥주 4종(봇짱·마돈나·소세키·노보상) 비교 시음 세트가 가장 인기 있습니다.</li>
+              <li>이마바리 닭껍질구이, 센잔키(닭튀김), 자코텐 등 에히메 향토 안주 메뉴가 다양합니다.</li>
+            </ul>
+          </div>
+          <div class="link-preview">
+            <span class="domain-pill">minakuchi-shuzo.jp</span>
+            <div class="btn-row">
+              <a class="btn-link warm-btn" href="https://minakuchi-shuzo.jp/" target="_blank" rel="noopener noreferrer">공식 홈페이지 ↗</a>
+              <a class="btn-link secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Dogo+Beer+Hall+Matsuyama" target="_blank" rel="noopener noreferrer">사진·지도 미리보기 ↗</a>
+            </div>
+          </div>
+        </article>
       </div>
+
+      <h3 class="sub-heading">히로시마 저녁 맛집 — 오코노미야키 &amp; 1월 제철 굴요리 (2일차)</h3>
+      <div class="spot-list">
+        <article class="card">
+          <div>
+            <span class="tag">오코노미야키 명점 · 16:00~22:30</span>
+            <h3>야겐보리 핫쇼 (薬研堀 八昌)</h3>
+            <ul class="clean">
+              <li>얇은 반죽, 바삭하게 볶은 소바 면, 풍부한 양배추가 어우러진 히로시마풍 오코노미야키 대표 노포입니다.</li>
+              <li>철판 요리 및 겨울철 제철 굴 토핑 메뉴도 인기가 높습니다.</li>
+              <li>일요일은 21:00 마감·월요일 정기휴무이며, 피크타임 대기가 길어 16~17시 오픈 직후 방문을 추천합니다.</li>
+            </ul>
+          </div>
+          <div class="link-preview">
+            <span class="domain-pill">okonomiyaki.or.jp/shop/view/10015</span>
+            <div class="btn-row">
+              <a class="btn-link primary" href="https://www.okonomiyaki.or.jp/shop/view/10015" target="_blank" rel="noopener noreferrer">공식 안내 ↗</a>
+              <a class="btn-link secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Yagenbori+Hassho+Hiroshima" target="_blank" rel="noopener noreferrer">사진·지도 미리보기 ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="tag">히로시마 원조 노포 · ~21:00 전후</span>
+            <h3>밋짱 총본점 (みっちゃん総本店)</h3>
+            <ul class="clean">
+              <li>히로시마 오코노미야키의 기틀을 세운 원조 브랜드로, 핫초보리 본점·오리즈루 타워점 등 시내 접근성이 뛰어납니다.</li>
+              <li>오코노미야키와 함께 철판에 구워내는 굴 버터구이·철판 안주가 저녁 맥주와 잘 어울립니다.</li>
+              <li>지점별 브레이크타임 및 화요일 휴무 여부가 다르므로 방문 전 영업시간 확인을 권장합니다.</li>
+            </ul>
+          </div>
+          <div class="link-preview">
+            <span class="domain-pill">okonomi.co.jp</span>
+            <div class="btn-row">
+              <a class="btn-link primary" href="https://www.okonomi.co.jp/" target="_blank" rel="noopener noreferrer">공식 홈페이지 ↗</a>
+              <a class="btn-link secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Micchan+Sohonten+Hatchobori+Hiroshima" target="_blank" rel="noopener noreferrer">사진·지도 미리보기 ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="tag">강 위 선상 굴요리 전문점</span>
+            <h3>가키부네 카나와 (かき船 かなわ)</h3>
+            <ul class="clean">
+              <li>히로시마 시내 강 위에 띄운 선박 레스토랑에서 여유롭게 식사할 수 있는 1월 겨울 최고의 굴요리 명소입니다.</li>
+              <li>신선한 생굴, 숯불·철판 굴구이, 정갈한 굴 가이세키 코스까지 다양한 방식으로 맛볼 수 있습니다.</li>
+              <li>저녁 시간대는 분위기가 좋고 인기가 많아 공식 홈페이지에서 사전 예약을 권장합니다.</li>
+            </ul>
+          </div>
+          <div class="link-preview">
+            <span class="domain-pill">kanawa.co.jp</span>
+            <div class="btn-row">
+              <a class="btn-link primary" href="https://www.kanawa.co.jp/" target="_blank" rel="noopener noreferrer">공식 홈페이지 ↗</a>
+              <a class="btn-link secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Kakibune+Kanawa+Hiroshima" target="_blank" rel="noopener noreferrer">사진·지도 미리보기 ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="meta-note">※ 영업시간 및 정기휴무는 현지 사정·공휴일에 따라 변동될 수 있으므로 출발 전 공식 홈페이지 또는 구글 지도를 한 번 더 확인하세요.</p>
+    </section>
+
+    <!-- 4. 주요 드라이브 · 관광 스폿 -->
+    <section id="spots">
+      <h2>4. 주요 드라이브 · 관광 스폿 (공식 링크 &amp; 지도)</h2>
       <div class="spot-list">
         <div class="spot-item">
-          <strong>오노미치시</strong>
-          <p>언덕길과 바다 풍경이 어우러진 항구 도시로, 해안 도로 드라이브와 겨울 바닷가 산책에 적합합니다.</p>
+          <div>
+            <strong class="spot-name">오노미치시 &amp; 시마나미 카이도</strong>
+            <p>언덕길과 항구 풍경이 어우러진 오노미치에서 시작해 세토 내해 섬들을 다리로 건너는 일본 대표 해상 드라이브 루트입니다.</p>
+          </div>
+          <div class="link-preview">
+            <span class="domain-pill">ononavi.jp</span>
+            <div class="btn-row">
+              <a class="btn-link primary" href="https://www.ononavi.jp/" target="_blank" rel="noopener noreferrer">공식 홈페이지 ↗</a>
+              <a class="btn-link secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Onomichi+Shimanami+Kaido" target="_blank" rel="noopener noreferrer">사진·지도 ↗</a>
+            </div>
+          </div>
         </div>
+
         <div class="spot-item">
-          <strong>미라이신노오카</strong>
-          <p>오노미치시 세토다 방면에 자리한 대리석 조형 정원으로, 탁 트인 바다 전망을 감상하며 걷기 좋습니다.</p>
+          <div>
+            <strong class="spot-name">미라이신노오카 (코산지 박물관)</strong>
+            <p>시마나미 카이도 세토다(이쿠치지마)에 자리한 순백의 대리석 조형 정원으로 탁 트인 바다 전망 산책에 좋습니다.</p>
+          </div>
+          <div class="link-preview">
+            <span class="domain-pill">kousanji.or.jp</span>
+            <div class="btn-row">
+              <a class="btn-link primary" href="https://www.kousanji.or.jp/" target="_blank" rel="noopener noreferrer">공식 홈페이지 ↗</a>
+              <a class="btn-link secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Mirai+Shin+no+Oka+Kosanji" target="_blank" rel="noopener noreferrer">사진·지도 ↗</a>
+            </div>
+          </div>
         </div>
+
         <div class="spot-item">
-          <strong>이쓰쿠시마 신사 (미야지마)</strong>
-          <p>차량은 본토 선착장 인근에 주차하고 페리로 건너가며, 물 위에 떠 있는 신사와 산책로를 여유롭게 둘러볼 수 있습니다.</p>
+          <div>
+            <strong class="spot-name">도고온천 본관 &amp; 상점가 (마쓰야마)</strong>
+            <p>일본 최고(最古) 온천 중 하나로 꼽히는 목조 온천 본관과 레트로한 하이카라도리 상점가 야경 산책이 백미입니다.</p>
+          </div>
+          <div class="link-preview">
+            <span class="domain-pill">dogo.jp</span>
+            <div class="btn-row">
+              <a class="btn-link warm-btn" href="https://dogo.jp/" target="_blank" rel="noopener noreferrer">공식 홈페이지 ↗</a>
+              <a class="btn-link secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Dogo+Onsen+Honkan+Matsuyama" target="_blank" rel="noopener noreferrer">사진·지도 ↗</a>
+            </div>
+          </div>
         </div>
+
         <div class="spot-item">
-          <strong>미타키 데라 &amp; 슛케이엔</strong>
-          <p>히로시마 시내 근교에서 숲길과 전통 정원을 거닐며 여행 마지막 날 차분하게 숨을 고르기 좋은 장소입니다.</p>
+          <div>
+            <strong class="spot-name">마쓰야마성 (로프웨이·천수각)</strong>
+            <p>도심 언덕 위에 자리한 현존 12천수각 중 한 곳으로, 로프웨이나 리프트를 타고 올라 마쓰야마 시내와 세토 내해를 조망합니다.</p>
+          </div>
+          <div class="link-preview">
+            <span class="domain-pill">matsuyamajo.jp</span>
+            <div class="btn-row">
+              <a class="btn-link warm-btn" href="https://www.matsuyamajo.jp/" target="_blank" rel="noopener noreferrer">공식 홈페이지 ↗</a>
+              <a class="btn-link secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Matsuyama+Castle" target="_blank" rel="noopener noreferrer">사진·지도 ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="spot-item">
+          <div>
+            <strong class="spot-name">이쓰쿠시마 신사 (미야지마)</strong>
+            <p>차량은 본토 미야지마구치 선착장 인근에 주차하고 페리로 건너며, 물 위에 떠 있는 붉은 도리이와 신사를 여유롭게 둘러봅니다.</p>
+          </div>
+          <div class="link-preview">
+            <span class="domain-pill">itsukushimajinja.jp</span>
+            <div class="btn-row">
+              <a class="btn-link primary" href="https://www.itsukushimajinja.jp/" target="_blank" rel="noopener noreferrer">공식 홈페이지 ↗</a>
+              <a class="btn-link secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Itsukushima+Shrine+Miyajima" target="_blank" rel="noopener noreferrer">사진·지도 ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="spot-item">
+          <div>
+            <strong class="spot-name">슛케이엔 &amp; 미타키 데라</strong>
+            <p>히로시마 시내와 근교에서 고즈넉한 전통 정원과 사찰 숲길을 거닐며 여행 마지막 날 차분하게 숨을 고르기 좋습니다.</p>
+          </div>
+          <div class="link-preview">
+            <span class="domain-pill">shukkeien.jp</span>
+            <div class="btn-row">
+              <a class="btn-link primary" href="https://shukkeien.jp/" target="_blank" rel="noopener noreferrer">공식 홈페이지 ↗</a>
+              <a class="btn-link secondary" href="https://www.google.com/maps/search/?api=1&amp;query=Shukkeien+Garden+Hiroshima" target="_blank" rel="noopener noreferrer">사진·지도 ↗</a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section>
-      <h2>2박 3일 추천 일정</h2>
+    <!-- 5. 2박 3일 추천 일정 -->
+    <section id="schedule">
+      <h2>5. 마쓰야마 포함 2박 3일 추천 일정</h2>
       <div class="timeline">
         <div class="day-card">
           <div class="day-header">
-            <span class="day-title">1일차 — 공항 렌터카 픽업 &amp; 오노미치 해안 드라이브</span>
+            <span class="day-title">1일차 — 공항 렌터카 → 시마나미 카이도 → 마쓰야마 도고온천 1박</span>
             <span class="day-date">1월 15일 (금)</span>
           </div>
-          <p>히로시마 공항 도착 후 렌터카를 수령해 오노미치시와 미라이신노오카 방면으로 이동합니다. 해안 풍경을 감상하며 여유롭게 드라이브한 뒤 숙소에 체크인해 노천탕으로 여독을 풉니다.</p>
+          <p>히로시마 공항 도착 후 렌터카를 수령해 오노미치와 미라이신노오카를 거쳐 시마나미 카이도 해상 다리를 건너 마쓰야마로 이동합니다. 도고온천 숙소(야마토야 혼텐 또는 후나야)에 체크인해 노천탕으로 여독을 푼 뒤, 저녁에는 <strong>가도야·아키요시</strong>에서 도미밥을 먹고 <strong>도고 맥주관</strong>에서 수제맥주로 하루를 마무리합니다.</p>
         </div>
-        <div class="day-card">
+
+        <div class="day-card warm-border">
           <div class="day-header">
-            <span class="day-title">2일차 — 미야지마 산책 &amp; 노천탕 휴식</span>
+            <span class="day-title">2일차 — 마쓰야마성 → 차량 선적 크루즈 페리 → 히로시마 숙소 &amp; 저녁 맛집</span>
             <span class="day-date">1월 16일 (토)</span>
           </div>
-          <p>미야지마로 건너가 이쓰쿠시마 신사와 해안 산책로를 느긋하게 둘러봅니다. 오후에는 Miyajima-an Hiroshima 또는 그랜드 프린스호텔 히로시마에서 온천욕과 휴식 위주로 시간을 보냅니다.</p>
+          <p>아침 온천 후 도고온천 상점가 산책 및 마쓰야마성 전망을 둘러본 뒤, 마쓰야마 관광항에서 차량을 실을 수 있는 <strong>세토내해 기선 크루즈 페리</strong>(약 2시간 40분)를 타고 히로시마항으로 이동합니다. 히로시마 숙소(그랜드 프린스호텔 히로시마 또는 Miyajima-an)에 체크인하고, 저녁에는 <strong>야겐보리 핫쇼·밋짱 총본점</strong>의 오코노미야키 또는 <strong>가키부네 카나와</strong>의 제철 굴요리를 즐깁니다.</p>
         </div>
+
         <div class="day-card">
           <div class="day-header">
-            <span class="day-title">3일차 — 정원 산책 &amp; 공항 렌터카 반납</span>
+            <span class="day-title">3일차 — 미야지마 이쓰쿠시마 신사(또는 정원 산책) → 공항 렌터카 반납</span>
             <span class="day-date">1월 17일 (일)</span>
           </div>
-          <p>미타키 데라 또는 슛케이엔에서 가벼운 오전 산책을 마친 뒤 히로시마 공항으로 이동합니다. 렌터카를 반납하고 인천행 직항편으로 복귀합니다.</p>
+          <p>오전에는 미야지마로 건너가 이쓰쿠시마 신사와 해안 산책로를 여유롭게 둘러보거나(시내 일정 선호 시 슛케이엔·미타키 데라 산책), 오후 일정에 맞춰 히로시마 공항으로 이동해 렌터카를 반납하고 인천행 직항편으로 복귀합니다.</p>
         </div>
+      </div>
+    </section>
+
+    <!-- 6. 한국인 여행 블로그 후기 추천 TOP 10 -->
+    <section id="reviews">
+      <h2>6. 한국인 여행 블로그 후기 추천 TOP 10</h2>
+      <p class="review-intro">실제 한국인 여행자들이 남긴 이동·숙소·맛집 후기를 추천순으로 정리했습니다.</p>
+      <div class="review-list">
+        <article class="review-item top3">
+          <div class="rank-badge">TOP 1</div>
+          <div class="review-body">
+            <div class="review-meta"><span class="review-cat">코스·페리·렌터카</span></div>
+            <h3 class="review-title">마쓰야마 히로시마 크루즈와 페리 탑승 후기, 렌트카까지 한 번에</h3>
+            <p class="review-desc">히로시마⇄마쓰야마 크루즈 페리 탑승 절차와 렌터카 연계 동선을 한눈에 정리한 핵심 후기.</p>
+            <div class="review-foot">
+              <span class="domain-pill">wangta20.tistory.com</span>
+              <a class="btn-link warm-btn" href="https://wangta20.tistory.com/entry/%EB%A7%88%EC%93%B0%EC%95%BC%EB%A7%88-%ED%9E%88%EB%A1%9C%EC%8B%9C%EB%A7%88-%ED%81%AC%EB%A3%A8%EC%A6%88%EC%99%80-%ED%8E%98%EB%A6%AC-%ED%83%91%EC%8A%B9-%ED%9B%84%EA%B8%B0-%EB%A0%8C%ED%8A%B8%EC%B9%B4%EA%B9%8C%EC%A7%80-%ED%95%9C-%EB%B2%88%EC%97%90" target="_blank" rel="noopener noreferrer">후기 원문 보기 ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-item top3">
+          <div class="rank-badge">TOP 2</div>
+          <div class="review-body">
+            <div class="review-meta"><span class="review-cat">드라이브</span></div>
+            <h3 class="review-title">일본 시마나미카이도 드라이브 코스 완전정복｜놓치면 후회하는 뷰포인트 5선</h3>
+            <p class="review-desc">1일차 오노미치→마쓰야마 드라이브 중 들르기 좋은 시마나미 카이도 핵심 전망대·스폿 정리.</p>
+            <div class="review-foot">
+              <span class="domain-pill">catsolbangwul-33.tistory.com</span>
+              <a class="btn-link warm-btn" href="https://catsolbangwul-33.tistory.com/entry/%EC%9D%BC%EB%B3%B8-%EC%8B%9C%EB%A7%88%EB%82%98%EB%AF%B8%EC%B9%B4%EC%9D%B4%EB%8F%84-%EB%93%9C%EB%9D%BC%EC%9D%B4%EB%B8%8C-%EC%BD%94%EC%8A%A4-%EC%99%84%EC%A0%84%EC%A0%95%EB%B3%B5%EF%BD%9C%EB%86%93%EC%B9%98%EB%A9%B4-%ED%9B%84%ED%9A%8C%ED%95%98%EB%8A%94-%EB%B7%B0%ED%8F%AC%EC%9D%B8%ED%8A%B8-5%EC%84%A0" target="_blank" rel="noopener noreferrer">후기 원문 보기 ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-item top3">
+          <div class="rank-badge">TOP 3</div>
+          <div class="review-body">
+            <div class="review-meta"><span class="review-cat">마쓰야마 숙소</span></div>
+            <h3 class="review-title">마쓰야마 도고온천 료칸 ‘야마토야 혼텐(大和屋本店)’ 숙박 후기</h3>
+            <p class="review-desc">도고온천 본관 바로 옆 야마토야 혼텐의 객실, 노천탕, 무료 사케바, 식사 실체험 후기.</p>
+            <div class="review-foot">
+              <span class="domain-pill">pglog.tistory.com</span>
+              <a class="btn-link warm-btn" href="https://pglog.tistory.com/324" target="_blank" rel="noopener noreferrer">후기 원문 보기 ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-item">
+          <div class="rank-badge">TOP 4</div>
+          <div class="review-body">
+            <div class="review-meta"><span class="review-cat">마쓰야마 숙소</span></div>
+            <h3 class="review-title">도고온천 료칸 비교 추천 및 예약 팁</h3>
+            <p class="review-desc">야마토야 혼텐·후나야·도고칸 등 도고온천 대표 료칸 비교와 예약 전 체크포인트 정리.</p>
+            <div class="review-foot">
+              <span class="domain-pill">hiro-enter.tistory.com</span>
+              <a class="btn-link primary" href="https://hiro-enter.tistory.com/entry/%EC%9D%BC%EB%B3%B8-%EC%98%A8%EC%B2%9C-%EC%97%AC%ED%96%89-%EB%81%9D%ED%8C%90%EC%99%95-%EB%8F%84%EA%B3%A0%EC%98%A8%EC%B2%9C-%EB%A3%8C%EC%B9%B8-%EB%B9%84%EA%B5%90-%EC%B6%94%EC%B2%9C-%EB%B0%8F-%EC%98%88%EC%95%BD-%ED%8C%81" target="_blank" rel="noopener noreferrer">후기 원문 보기 ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-item">
+          <div class="rank-badge">TOP 5</div>
+          <div class="review-body">
+            <div class="review-meta"><span class="review-cat">마쓰야마 저녁</span></div>
+            <h3 class="review-title">카도야 도고츠바키자카점 우와지마식 도미밥 &amp; 도고온천 아스카노유 후기</h3>
+            <p class="review-desc">도고온천 인근 가도야에서 생도미회 덮밥(우와지마식 타이메시)을 즐기고 온천까지 이어가는 실방문기.</p>
+            <div class="review-foot">
+              <span class="domain-pill">woona.tistory.com</span>
+              <a class="btn-link primary" href="https://woona.tistory.com/1086" target="_blank" rel="noopener noreferrer">후기 원문 보기 ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-item">
+          <div class="rank-badge">TOP 6</div>
+          <div class="review-body">
+            <div class="review-meta"><span class="review-cat">마쓰야마 저녁</span></div>
+            <h3 class="review-title">아키요시 도고온천점(秋嘉 道後温泉店) 방문 후기</h3>
+            <p class="review-desc">도고온천 상점가 아키요시에서 맛보는 도미 요리와 현지 분위기·메뉴 구성을 담은 실방문 후기.</p>
+            <div class="review-foot">
+              <span class="domain-pill">ryunan9903.tistory.com</span>
+              <a class="btn-link primary" href="https://ryunan9903.tistory.com/571867" target="_blank" rel="noopener noreferrer">후기 원문 보기 ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-item">
+          <div class="rank-badge">TOP 7</div>
+          <div class="review-body">
+            <div class="review-meta"><span class="review-cat">마쓰야마 2차</span></div>
+            <h3 class="review-title">도고 맥주관 — 도고온천 본관 옆 수제맥주 실방문 후기</h3>
+            <p class="review-desc">온천욕 후 도고온천 본관 맞은편에서 즐기는 도고 수제맥주 4종과 에히메 안주 후기.</p>
+            <div class="review-foot">
+              <span class="domain-pill">ghostweb.tistory.com</span>
+              <a class="btn-link primary" href="https://ghostweb.tistory.com/553" target="_blank" rel="noopener noreferrer">후기 원문 보기 ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-item">
+          <div class="rank-badge">TOP 8</div>
+          <div class="review-body">
+            <div class="review-meta"><span class="review-cat">히로시마 저녁</span></div>
+            <h3 class="review-title">오코노미야끼 핫쇼 후기｜타베로그 1등 히로시마 오코노미야끼 맛집</h3>
+            <p class="review-desc">히로시마 최고 인기 오코노미야키 노포 핫쇼의 웨이팅 요령과 철판 직관 맛 평가.</p>
+            <div class="review-foot">
+              <span class="domain-pill">kimseongtae.tistory.com</span>
+              <a class="btn-link primary" href="https://kimseongtae.tistory.com/entry/%ED%83%80%EB%B2%A0%EB%A1%9C%EA%B7%B8-1%EB%93%B1-%ED%9E%88%EB%A1%9C%EC%8B%9C%EB%A7%88-%EC%98%A4%EC%BD%94%EB%85%B8%EB%AF%B8%EC%95%BC%EB%81%BC-%EB%A7%9B%EC%A7%91-%EC%98%A4%EC%BD%94%EB%85%B8%EB%AF%B8%EC%95%BC%EB%81%BC-%ED%95%AB%EC%87%BC-%ED%9B%84%EA%B8%B0" target="_blank" rel="noopener noreferrer">후기 원문 보기 ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-item">
+          <div class="rank-badge">TOP 9</div>
+          <div class="review-body">
+            <div class="review-meta"><span class="review-cat">히로시마 저녁</span></div>
+            <h3 class="review-title">밋쨩 핫쵸보리 본점 오꼬노미야끼 맛집 (야끼소바 추천) 후기</h3>
+            <p class="review-desc">원조 노포 밋짱 핫초보리 본점의 대표 메뉴 조합과 한국인 입맛 기준 솔직 후기.</p>
+            <div class="review-foot">
+              <span class="domain-pill">hwan-forever.tistory.com</span>
+              <a class="btn-link primary" href="https://hwan-forever.tistory.com/entry/%ED%9E%88%EB%A1%9C%EC%8B%9C%EB%A7%88-%EC%97%AC%ED%96%89-%EB%B0%8B%EC%A8%A9-%ED%95%AB%EC%B5%B8%EB%B3%B4%EB%A6%AC-%EB%B3%B8%EC%A0%90-%EC%98%A4%EA%BC%AC%EB%85%B8%EB%AF%B8%EC%95%BC%EB%81%BC-%EB%A7%9B%EC%A7%91-%EC%95%BC%EB%81%BC%EC%86%8C%EB%B0%94-%EC%B6%94%EC%B2%9C%F0%9F%91%8D" target="_blank" rel="noopener noreferrer">후기 원문 보기 ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-item">
+          <div class="rank-badge">TOP 10</div>
+          <div class="review-body">
+            <div class="review-meta"><span class="review-cat">히로시마·미야지마 굴</span></div>
+            <h3 class="review-title">미야지마 굴 요리 맛집 ‘카키야(Kakiya, 牡蠣屋)’ 탐방기</h3>
+            <p class="review-desc">3일차 미야지마 방문 시 필수 코스인 굴구이·굴밥·굴 정식 전문점 카키야 실방문 후기.</p>
+            <div class="review-foot">
+              <span class="domain-pill">redananas.tistory.com</span>
+              <a class="btn-link primary" href="https://redananas.tistory.com/entry/%ED%9E%88%EB%A1%9C%EC%8B%9C%EB%A7%88-%EC%97%AC%ED%96%89-%EB%AF%B8%EC%95%BC%EC%A7%80%EB%A7%88-%ED%83%90%EB%B0%A9%EA%B8%B0-2-%EB%AF%B8%EC%95%BC%EC%A7%80%EB%A7%88-%EA%B5%B4-%EC%9A%94%EB%A6%AC-%EB%A7%9B%EC%A7%91-%EC%B9%B4%ED%82%A4%EC%95%BCKakiya-%E7%89%A1%E8%A0%A3%E5%B1%8B" target="_blank" rel="noopener noreferrer">후기 원문 보기 ↗</a>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
     <footer>
-      히로시마 2박 3일 힐링 여행 일정표 · 1월 15일(금) ~ 1월 17일(일)
+      <div>히로시마 &amp; 마쓰야마 2박 3일 힐링 여행 일정표 · 1월 15일(금) ~ 1월 17일(일)</div>
+      <button type="button" class="btn-copy" onclick="copyShareUrl()">카톡 공유용 링크 복사하기</button>
     </footer>
   </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite">공유 링크가 복사되었습니다!</div>
+
+  <script>
+    function copyShareUrl() {
+      var shareUrl = 'https://maxcode777.github.io/hiroshima-healing-trip/';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(shareUrl).then(showToast, fallbackCopy);
+      } else {
+        fallbackCopy();
+      }
+      function fallbackCopy() {
+        var el = document.createElement('textarea');
+        el.value = shareUrl;
+        el.setAttribute('readonly', '');
+        el.style.position = 'absolute';
+        el.style.left = '-9999px';
+        document.body.appendChild(el);
+        el.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(el);
+        showToast();
+      }
+    }
+    function showToast() {
+      var toast = document.getElementById('toast');
+      toast.classList.add('show');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(function () {
+        toast.classList.remove('show');
+      }, 2200);
+    }
+  </script>
 </body>
 </html>
