@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>히로시마 2박 3일 렌터카 &amp; 노천탕 힐링 여행 일정표</title>
+  <meta name="description" content="인천 직항 1월 15일(금)~17일(일) 히로시마 2박 3일 렌터카 드라이브 &amp; 노천탕 힐링 여행 일정표" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="히로시마 2박 3일 렌터카 &amp; 노천탕 힐링 여행 일정표" />
+  <meta property="og:description" content="1월 15일(금)~17일(일) · 미야지마 노천탕 숙소, 오노미치 드라이브, 2박 3일 추천 일정" />
+  <meta property="og:url" content="https://maxcode777.github.io/hiroshima-healing-trip/" />
+  <style>
+    :root {
+      --bg: #f6f7f5;
+      --surface: #ffffff;
+      --text: #1f2937;
+      --muted: #5b6472;
+      --accent: #2c5e4f;
+      --accent-soft: #e8f1ee;
+      --warm: #b4653c;
+      --warm-soft: #fbf1eb;
+      --border: #e5e7eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header.hero {
+      background: linear-gradient(135deg, #21473c 0%, #376d5c 100%);
+      color: #ffffff;
+      border-radius: 20px;
+      padding: 36px 32px;
+      margin-bottom: 28px;
+      box-shadow: 0 12px 30px rgba(33, 71, 60, 0.16);
+    }
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .badge {
+      background: rgba(255, 255, 255, 0.16);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 500;
+    }
+    header.hero h1 {
+      margin: 0 0 10px;
+      font-size: 1.85rem;
+      letter-spacing: -0.02em;
+    }
+    header.hero p {
+      margin: 0;
+      opacity: 0.92;
+      font-size: 1rem;
+    }
+    section {
+      margin-bottom: 32px;
+    }
+    h2 {
+      font-size: 1.3rem;
+      margin: 0 0 16px;
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 1.12rem;
+      color: #111827;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 6px;
+      margin-bottom: 10px;
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    .tag.warm {
+      background: var(--warm-soft);
+      color: var(--warm);
+    }
+    ul.clean {
+      margin: 8px 0 0;
+      padding-left: 18px;
+      color: #374151;
+    }
+    ul.clean li {
+      margin-bottom: 6px;
+    }
+    .spot-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .spot-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+    }
+    .spot-item strong {
+      display: block;
+      font-size: 1.03rem;
+      margin-bottom: 6px;
+      color: #111827;
+    }
+    .spot-item p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .day-card {
+      background: var(--surface);
+      border-left: 5px solid var(--accent);
+      border-top: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 24px;
+    }
+    .day-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .day-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #111827;
+    }
+    .day-date {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    .rental-box {
+      background: var(--warm-soft);
+      border: 1px solid #f0d7c8;
+      border-radius: 14px;
+      padding: 18px 22px;
+      margin-bottom: 18px;
+      font-size: 0.95rem;
+    }
+    .rental-box strong {
+      color: var(--warm);
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 36px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="badge-row">
+        <span class="badge">인천 직항 출발</span>
+        <span class="badge">1월 15일(금) ~ 1월 17일(일) · 2박 3일</span>
+        <span class="badge">렌터카 드라이브</span>
+        <span class="badge">노천탕 힐링</span>
+      </div>
+      <h1>히로시마 2박 3일 노천탕 &amp; 드라이브 힐링 가이드</h1>
+      <p>세토 내해의 잔잔한 바다 풍경과 겨울 노천탕 휴식을 중심으로 구성한 여유로운 렌터카 여행 일정입니다.</p>
+    </header>
+
+    <section>
+      <h2>추천 노천탕 숙소</h2>
+      <div class="grid-2">
+        <article class="card">
+          <span class="tag">미야지마구치 · 온천 료칸형</span>
+          <h3>Miyajima-an Hiroshima</h3>
+          <ul class="clean">
+            <li>실내탕과 함께 노천탕을 갖추어 1월의 차가운 바깥 공기를 맞으며 온천욕을 즐기기 좋습니다.</li>
+            <li>미야지마행 페리 선착장 인근에 자리해 섬 산책과 숙소 휴식을 자연스럽게 연결할 수 있습니다.</li>
+            <li>다이닝과 바 공간이 마련되어 있어 저녁 시간 숙소 내에서 조용히 머물기 좋습니다.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tag warm">세토 내해 오션뷰 · 리조트형</span>
+          <h3>그랜드 프린스호텔 히로시마</h3>
+          <ul class="clean">
+            <li>세토 내해 연안에 위치해 바다 전망을 바라보며 온천욕을 즐길 수 있습니다.</li>
+            <li>도심과 해안의 중간 지점으로 렌터카 주차 및 이동 동선이 쾌적합니다.</li>
+            <li>온천 대욕장과 스파·레스토랑 시설이 함께 있어 이동 피로를 줄이며 휴식하기 좋습니다.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>렌터카 픽업 &amp; 주요 힐링·드라이브 스폿</h2>
+      <div class="rental-box">
+        <strong>히로시마 공항 렌터카 픽업:</strong> 공항 주변에 도요타 렌트카, 타임즈카, 오릭스 렌트카, 니뽄 렌트카, 마쯔다 렌트카 히로시마 공항점이 모여 있어 도착 직후 수령과 마지막 날 반납이 편리합니다.
+      </div>
+      <div class="spot-list">
+        <div class="spot-item">
+          <strong>오노미치시</strong>
+          <p>언덕길과 바다 풍경이 어우러진 항구 도시로, 해안 도로 드라이브와 겨울 바닷가 산책에 적합합니다.</p>
+        </div>
+        <div class="spot-item">
+          <strong>미라이신노오카</strong>
+          <p>오노미치시 세토다 방면에 자리한 대리석 조형 정원으로, 탁 트인 바다 전망을 감상하며 걷기 좋습니다.</p>
+        </div>
+        <div class="spot-item">
+          <strong>이쓰쿠시마 신사 (미야지마)</strong>
+          <p>차량은 본토 선착장 인근에 주차하고 페리로 건너가며, 물 위에 떠 있는 신사와 산책로를 여유롭게 둘러볼 수 있습니다.</p>
+        </div>
+        <div class="spot-item">
+          <strong>미타키 데라 &amp; 슛케이엔</strong>
+          <p>히로시마 시내 근교에서 숲길과 전통 정원을 거닐며 여행 마지막 날 차분하게 숨을 고르기 좋은 장소입니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>2박 3일 추천 일정</h2>
+      <div class="timeline">
+        <div class="day-card">
+          <div class="day-header">
+            <span class="day-title">1일차 — 공항 렌터카 픽업 &amp; 오노미치 해안 드라이브</span>
+            <span class="day-date">1월 15일 (금)</span>
+          </div>
+          <p>히로시마 공항 도착 후 렌터카를 수령해 오노미치시와 미라이신노오카 방면으로 이동합니다. 해안 풍경을 감상하며 여유롭게 드라이브한 뒤 숙소에 체크인해 노천탕으로 여독을 풉니다.</p>
+        </div>
+        <div class="day-card">
+          <div class="day-header">
+            <span class="day-title">2일차 — 미야지마 산책 &amp; 노천탕 휴식</span>
+            <span class="day-date">1월 16일 (토)</span>
+          </div>
+          <p>미야지마로 건너가 이쓰쿠시마 신사와 해안 산책로를 느긋하게 둘러봅니다. 오후에는 Miyajima-an Hiroshima 또는 그랜드 프린스호텔 히로시마에서 온천욕과 휴식 위주로 시간을 보냅니다.</p>
+        </div>
+        <div class="day-card">
+          <div class="day-header">
+            <span class="day-title">3일차 — 정원 산책 &amp; 공항 렌터카 반납</span>
+            <span class="day-date">1월 17일 (일)</span>
+          </div>
+          <p>미타키 데라 또는 슛케이엔에서 가벼운 오전 산책을 마친 뒤 히로시마 공항으로 이동합니다. 렌터카를 반납하고 인천행 직항편으로 복귀합니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      히로시마 2박 3일 힐링 여행 일정표 · 1월 15일(금) ~ 1월 17일(일)
+    </footer>
+  </div>
+</body>
+</html>
